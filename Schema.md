@@ -2,15 +2,17 @@
 | column name          | data type             | details                    |
 | -------------------- |:---------------------:| --------------------------:|
 | `id`                 | integer               | not null, primary key      |
-| `username`           | string                | not null, indexed          |
+| `first_name`         | string                | not null, indexed          |
+| `last_name`          | string                | not null, indexed          |
 | `email`              | string                | not null, indexed, unique  |
-| `image_url`	       | string	               |                            |
+| `img_url`	       | string	               |                            |
 | `password_digest`    | string	               | not null                   |
 | `session_token`      | string	               | not null, indexed, unique  |
 | `created_at`	       | datetime              | not null                   |
 | `updated_at`	       | datetime              | not null                   | 
 
-- index on `username, unique: true`
+- index on `first_name`
+- index on `last_name`
 - index on `session_token, unique: true`
 
 ## `listings`
@@ -51,15 +53,16 @@
 | `reviewer_id`        | integer             | not null, indexed, foreign key |
 | `created_at`	       | datetime            | not null                       |
 | `updated_at`	       | datetime            | not null                       | 
+
 - `booking_id` references `bookings`
 - `reviewer_id` references `users`
-- index on `reviewer_id` and `booking_id`
+- index on `reviewer_id` and `booking_id`, `unique: true`
 
 ## `photos`   
 | column name          | data type           | details                        |
 | -------------------- |:-------------------:| ------------------------------:|
 | `id`                 | integer             | not null, primary key          |
-| `image_url`           | string              | not null                       |
+| `img_url`            | string              | not null                       |
 | `poster_id`          | integer             | not null, indexed, foreign key |
 | `listing_id`         | integer             | not null, indexed, foreign key |
 | `created_at`	       | datetime            | not null                       |
