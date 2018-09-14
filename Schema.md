@@ -16,14 +16,16 @@
 - index on `session_token, unique: true`
 
 ## `listings`
-| column name        | data type           | details                    |
-| ------------------ |:-------------------:| --------------------------:|
-| `id`               | integer             | not null, primary key      |
-| `title`            | string              | not null                   |
-| `description`      | text                | not null                   |
-| `host_id`          | integer             | not null, indexed          |
-| `created_at`	     | datetime            | not null                   |
-| `updated_at`	     | datetime            | not null                   | 
+| column name        | data type           | details                           |
+| ------------------ |:-------------------:| ---------------------------------:|
+| `id`               | integer             | not null, primary key             |
+| `title`            | string              | not null                          |
+| `lat`              | string              | not null                          |
+| `lng`              | string              | not null                          |
+| `description`      | text                | not null                          |
+| `host_id`          | integer             | not null, indexed, foreign key    |
+| `created_at`	     | datetime            | not null                          |
+| `updated_at`	     | datetime            | not null                          | 
 
 - `host_id` references `users`
 - index on `host_id`
