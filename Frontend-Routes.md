@@ -7,10 +7,10 @@
     * `Footer`
 * `/`
   * `splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
+* `/`
+  * `SignUpForm` (modal)
+* `/`
+  * `LoginForm` (modal)
 
 ### `Search`
 * `/s/:params`
