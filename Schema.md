@@ -19,11 +19,11 @@
 | column name        | data type           | details                           |
 | ------------------ |:-------------------:| ---------------------------------:|
 | `id`               | integer             | not null, primary key             |
+| `host_id`          | integer             | not null, indexed, foreign key    |
 | `title`            | string              | not null                          |
 | `lat`              | string              | not null                          |
 | `lng`              | string              | not null                          |
 | `description`      | text                | not null                          |
-| `host_id`          | integer             | not null, indexed, foreign key    |
 | `created_at`	     | datetime            | not null                          |
 | `updated_at`	     | datetime            | not null                          | 
 
@@ -49,10 +49,10 @@
 | column name          | data type           | details                        |
 | -------------------- |:-------------------:| ------------------------------:|
 | `id`                 | integer             | not null, primary key          |
-| `body`               | text                | not null                       |
-| `rating`             | integer             | not null                       |
 | `booking_id`         | integer             | not null, indexed, foreign key |
 | `reviewer_id`        | integer             | not null, indexed, foreign key |
+| `body`               | text                | not null                       |
+| `rating`             | integer             | not null                       |
 | `created_at`	       | datetime            | not null                       |
 | `updated_at`	       | datetime            | not null                       | 
 
@@ -64,9 +64,9 @@
 | column name          | data type           | details                        |
 | -------------------- |:-------------------:| ------------------------------:|
 | `id`                 | integer             | not null, primary key          |
-| `img_url`            | string              | not null                       |
 | `poster_id`          | integer             | not null, indexed, foreign key |
 | `listing_id`         | integer             | not null, indexed, foreign key |
+| `img_url`            | string              | not null                       |
 | `created_at`	       | datetime            | not null                       |
 | `updated_at`	       | datetime            | not null                       | 
 
@@ -78,9 +78,9 @@
 | column name          | data type           | details                        |
 | -------------------- |:-------------------:| ------------------------------:|
 | `id`                 | integer             | not null, primary key          |
-| `body`               | text                | not null                       |
 | `sender_id`          | integer             | not null, indexed, foreign key |
 | `receiver_id`        | integer             | not null, indexed, foreign key |
+| `body`               | text                | not null                       |
 | `created_at`	       | datetime            | not null                       |
 | `updated_at`	       | datetime            | not null                       | 
   
