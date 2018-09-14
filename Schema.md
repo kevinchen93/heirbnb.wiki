@@ -21,9 +21,9 @@
 | `id`               | integer             | not null, primary key             |
 | `host_id`          | integer             | not null, indexed, foreign key    |
 | `title`            | string              | not null                          |
+| `description`      | text                | not null                          |
 | `lat`              | string              | not null                          |
 | `lng`              | string              | not null                          |
-| `description`      | text                | not null                          |
 | `created_at`	     | datetime            | not null                          |
 | `updated_at`	     | datetime            | not null                          | 
 
